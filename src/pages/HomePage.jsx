@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { BookOpen, Shield, TrendingUp, Users } from 'lucide-react';
+import Button from '../components/Button';
+import Card from '../components/Card';
 
 function HomePage() {
   return (
@@ -13,11 +15,11 @@ function HomePage() {
             Learn crypto fundamentals and participate in DeFi activities safely with 
             step-by-step guidance from industry experts.
           </p>
-          <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link to="/lessons" className="btn btn-primary">
+          <div className="btn-group">
+            <Link to="/lessons" className="btn btn-primary btn-lg">
               Start Learning
             </Link>
-            <Link to="/guides" className="btn btn-secondary">
+            <Link to="/guides" className="btn btn-secondary btn-lg">
               Explore Guides
             </Link>
           </div>
@@ -30,7 +32,7 @@ function HomePage() {
           <h2 className="section-title">Everything You Need to Master DeFi</h2>
           
           <div className="grid grid-cols-2">
-            <div className="card feature-card">
+            <Card className="feature-card" elevated>
               <div className="feature-icon">
                 <BookOpen size={32} />
               </div>
@@ -39,12 +41,12 @@ function HomePage() {
                 Bite-sized educational content covering cryptocurrency fundamentals, 
                 blockchain technology, wallets, and trading basics.
               </p>
-              <Link to="/lessons" className="btn btn-primary" style={{ marginTop: '16px' }}>
+              <Link to="/lessons" className="btn btn-primary">
                 View Lessons
               </Link>
-            </div>
+            </Card>
 
-            <div className="card feature-card">
+            <Card className="feature-card" elevated>
               <div className="feature-icon">
                 <Shield size={32} />
               </div>
@@ -53,12 +55,12 @@ function HomePage() {
                 Step-by-step guides to setting up secure crypto wallets with 
                 recommended options and security best practices.
               </p>
-              <Link to="/guides" className="btn btn-primary" style={{ marginTop: '16px' }}>
+              <Link to="/guides" className="btn btn-primary">
                 Setup Wallet
               </Link>
-            </div>
+            </Card>
 
-            <div className="card feature-card">
+            <Card className="feature-card" elevated>
               <div className="feature-icon">
                 <TrendingUp size={32} />
               </div>
@@ -67,12 +69,12 @@ function HomePage() {
                 Curated recommendations for top DeFi and NFT projects with 
                 risk assessments and participation instructions.
               </p>
-              <Link to="/guides" className="btn btn-primary" style={{ marginTop: '16px' }}>
+              <Link to="/guides" className="btn btn-primary">
                 Explore Projects
               </Link>
-            </div>
+            </Card>
 
-            <div className="card feature-card">
+            <Card className="feature-card" elevated>
               <div className="feature-icon">
                 <Users size={32} />
               </div>
@@ -81,22 +83,22 @@ function HomePage() {
                 Step-by-step instructions for participating in DeFi activities 
                 with interactive walkthroughs and safety tips.
               </p>
-              <Link to="/tutorials" className="btn btn-primary" style={{ marginTop: '16px' }}>
+              <Link to="/tutorials" className="btn btn-primary">
                 Start Tutorial
               </Link>
-            </div>
+            </Card>
           </div>
         </div>
       </section>
 
       {/* CTA Section */}
-      <section style={{ padding: '80px 0', background: 'white' }}>
+      <section className="features-section">
         <div className="container" style={{ textAlign: 'center' }}>
           <h2 className="section-title">Ready to Start Your DeFi Journey?</h2>
-          <p style={{ fontSize: '18px', marginBottom: '32px', color: '#6b7280' }}>
+          <p className="text-lg text-secondary" style={{ marginBottom: 'var(--space-8)', maxWidth: '600px', marginLeft: 'auto', marginRight: 'auto' }}>
             Join thousands of users who are safely exploring the world of decentralized finance.
           </p>
-          <Link to="/subscription" className="btn btn-primary" style={{ fontSize: '18px', padding: '16px 32px' }}>
+          <Link to="/subscription" className="btn btn-primary btn-xl">
             Get Premium Access
           </Link>
         </div>

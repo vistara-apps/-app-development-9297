@@ -10,12 +10,10 @@ function Header() {
     <header className="header">
       <div className="container">
         <nav className="nav">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-            <BookOpen size={32} color="white" />
-            <h1 style={{ color: 'white', fontSize: '24px', fontWeight: '700' }}>
-              Defi Maestro
-            </h1>
-          </div>
+          <Link to="/" className="nav-brand">
+            <BookOpen size={32} />
+            <span>DeFi Maestro</span>
+          </Link>
           
           <ul className="nav-links">
             <li>
@@ -60,7 +58,9 @@ function Header() {
             </li>
           </ul>
 
-          <ConnectButton />
+          <div className="nav-actions">
+            <ConnectButton />
+          </div>
         </nav>
       </div>
     </header>
