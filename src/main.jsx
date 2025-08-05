@@ -24,7 +24,7 @@ import './index.css'
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <WagmiProvider config={getDefaultConfig({
-      appName: "DeFi Maestro",
+      appName: "Defi Maestro",
       projectId: "9f4bd472c01ba49282b42e5e1874c2af",
       chains: [mainnet, polygon, optimism, arbitrum, base],
     })}>

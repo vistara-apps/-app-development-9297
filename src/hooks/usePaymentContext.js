@@ -6,16 +6,16 @@ import { withPaymentInterceptor, decodeXPaymentResponse } from "x402-axios";
 export function usePaymentContext() {
   const { data: walletClient, isError, isLoading } = useWalletClient();
 
-  const createSession = useCallback(async (amount = "$9.99") => {
+  const createSession = useCallback(async (amount = "$2") => {
     if (!walletClient || !walletClient.account) throw new Error("please connect your wallet");
     if (isError) throw new Error("wallet not connected");
     if (isLoading) throw new Error("wallet is loading");
     
     const baseClient = axios.create({
-        baseURL: "https://payments.vistara.dev",
-        headers: {
-            "Content-Type": "application/json",
-        },
+      baseURL: "https://payments.vistara.dev",
+      headers: {
+        "Content-Type": "application/json",
+      },
     });
     
     const apiClient = withPaymentInterceptor(baseClient, walletClient);
